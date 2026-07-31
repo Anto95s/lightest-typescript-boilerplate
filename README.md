@@ -1,6 +1,4 @@
-# Cinemo — Minimal boilerplate
-
-Short description
+# Lightest boilerplate!
 
 This repository contains an extremely lightweight boilerplate for TypeScript-based frontend applications. It provides only the minimal structure needed to get started quickly: an entry page, routing, folders for pages, assets, and services. It is intended as a simple, easy-to-extend starting point.
 
@@ -24,7 +22,7 @@ Typical structure
 - assets/
 - service/
 
-Quick start
+Quick start:
 
 Install dependencies and start the development server:
 
@@ -33,10 +31,6 @@ npm install
 npm run dev
 ```
 
-Customization
-
 Add libraries, build tools, or configuration as needed. This boilerplate is intentionally unopinionated and meant as a clean foundation.
-
-Contributing
 
 Contributions and improvements are welcome; keep the base simple and lightweight.
