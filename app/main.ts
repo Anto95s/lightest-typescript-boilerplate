@@ -1,6 +1,5 @@
-import { Home } from './pages/Home/Home.ts';
-import { About } from './pages/About/index.ts';
-import routes from './routes.ts';
+import Home from './pages/Home/Home';
+import routes from './routes';
 
 const app = document.querySelector('#app');
 
@@ -16,7 +15,9 @@ document.addEventListener('click', (e) => {
 
 const render = () => {
     const page = routes[window.location.pathname] ?? Home;
-    app!.innerHTML = page();
+
+    app!.innerHTML = page.render();
+    page.init?.();
 };
 
 window.addEventListener('popstate', render);

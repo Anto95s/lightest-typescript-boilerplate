@@ -1,7 +1,8 @@
-import { Home } from './pages/Home/Home.ts';
-import { About } from './pages/About/About.ts';
+import Home from './pages/Home/Home';
+import About from './pages/About/About';
+import type { Page } from './pages/Pages';
 
-const routes: Record<string, () => string> = {
+const routes: Record<string, Page> = {
     '/': Home,
     '/about': About
 };
